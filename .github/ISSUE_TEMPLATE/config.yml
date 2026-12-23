@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Discussions
-    url: https://github.com/lemmagrp/discussions
-    about: Ask questions, share ideas, or start an open-ended discussion.
+  - name: Discord
+    url: https://discord.gg/2URmJRegcr
+    about: Ask questions, share suggestions, or start a discussion in our primary community channel.
   - name: Email lemma group
     url: mailto:lemma@gmx.ie
     about: Contact the group directly.

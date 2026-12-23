@@ -24,15 +24,19 @@ Do not force-push or delete protected branches.
 ## Pull requests
 
 - Explain what changed and why.
-- Reference related issues or discussions.
+- Reference related issues.
 - List checks or tests you ran.
 - Keep unrelated changes in separate pull requests.
 - Follow the conventions documented in each repository's README and `docs/` directory.
 
+## Questions and discussions
+
+Discussions, suggestions, questions, and other community conversations happen primarily in our [Discord](https://discord.gg/2URmJRegcr). You can also email [lemma@gmx.ie](mailto:lemma@gmx.ie).
+
 ## Reporting bugs and requesting features
 
-Use the repository's issue templates. For usage questions, ideas, or open-ended discussion, use [lemmagrp/discussions](https://github.com/lemmagrp/discussions) or email [lemma@gmx.ie](mailto:lemma@gmx.ie).
+Use the repository's issue templates for bug reports and feature requests.
 
 ## Code of conduct
 
-All participation is governed by our [Code of Conduct](./CODE_OF_CONDUCT.md).
+All participation is governed by our [Code of Conduct](https://github.com/lemmagrp/.github/blob/main/CODE_OF_CONDUCT.md).

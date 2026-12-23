@@ -12,9 +12,9 @@
 
 <p align="center">
   <a href="https://lemmagrp.com">Website</a> ·
+  <a href="https://discord.gg/2URmJRegcr">Discord</a> ·
   <a href="https://github.com/lemmagrp/cli">CLI</a> ·
   <a href="https://github.com/lemmagrp/mentoria">Mentoria</a> ·
-  <a href="https://github.com/lemmagrp/discussions">Discussions</a> ·
   <a href="mailto:lemma@gmx.ie">Contact</a>
 </p>
 
@@ -38,9 +38,10 @@ Our public website is [lemmagrp.com](https://lemmagrp.com), where we publish:
 | [Website](https://lemmagrp.com) | The group's public knowledge portal and blog. |
 | [CLI](https://github.com/lemmagrp/cli) | `lemma` command-line tool for building, checking, and deploying lemma websites. |
 | [Mentoria](https://github.com/lemmagrp/mentoria) | Materials and information for the group's free mentoring program. |
-| [Discussions](https://github.com/lemmagrp/discussions) | Open notes, discussions, and exploratory texts. |
+| [Research](https://github.com/lemmagrp/research) | Research computations and supporting materials. This repository will be made public in the future. |
+| [Papers](https://github.com/lemmagrp/papers) | Repository used to discuss work in progress. |
 
-The website source, papers, research computations, and infrastructure are kept in organization repositories with access managed by the group.
+Some repositories, including the website source and infrastructure, are kept private and managed by the group.
 
 ## Contributing
 
@@ -51,10 +52,13 @@ We welcome contributions from group members and collaborators:
 3. Keep changes focused and follow the repository's local conventions.
 4. Main branches are protected. Pull requests require approval from the code owner, [@ximenesyuri](https://github.com/ximenesyuri); only `@ximenesyuri` can bypass branch protection.
 
-Please read our [Contributing Guide](./CONTRIBUTING.md), [Code of Conduct](./CODE_OF_CONDUCT.md), and [Security Policy](./SECURITY.md) before contributing. For usage questions or ideas, use [Discussions](https://github.com/lemmagrp/discussions) or email [lemma@gmx.ie](mailto:lemma@gmx.ie).
+Please read our [Contributing Guide](https://github.com/lemmagrp/.github/blob/main/CONTRIBUTING.md), [Code of Conduct](https://github.com/lemmagrp/.github/blob/main/CODE_OF_CONDUCT.md), and [Security Policy](https://github.com/lemmagrp/.github/blob/main/SECURITY.md) before contributing.
+
+Discussions, suggestions, questions, and other community conversations happen primarily in our [Discord](https://discord.gg/2URmJRegcr). You can also reach us by email at [lemma@gmx.ie](mailto:lemma@gmx.ie).
 
 ## Contact
 
 - Website: [lemmagrp.com](https://lemmagrp.com)
+- Discord: [discord.gg/2URmJRegcr](https://discord.gg/2URmJRegcr)
 - Email: [lemma@gmx.ie](mailto:lemma@gmx.ie)
 - Location: Brazil
