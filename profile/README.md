@@ -7,10 +7,6 @@
 <h1 align="center">lemma group</h1>
 
 <p align="center">
-  <strong>Group of Researchers and Software Developers acting on the interplay of Mathematics and Programming.</strong>
-</p>
-
-<p align="center">
   <a href="https://lemmagrp.com">Website</a> ·
   <a href="https://discord.gg/2URmJRegcr">Discord</a> ·
   <a href="https://github.com/lemmagrp/cli">CLI</a> ·
