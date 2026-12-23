@@ -4,6 +4,8 @@
   </a>
 </p>
 
+---
+
 <p align="center">
   <a href="https://lemmagrp.com">Website</a> ·
   <a href="https://discord.gg/2URmJRegcr">Discord</a> ·
