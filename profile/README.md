@@ -50,7 +50,7 @@ We welcome contributions from group members and collaborators:
 1. Create a branch from `main` in the relevant repository.
 2. Open a pull request describing the change and any checks you ran.
 3. Keep changes focused and follow the repository's local conventions.
-4. Main branches are protected. Pull requests require approval from the code owner, [@ximenesyuri](https://github.com/ximenesyuri); only `@ximenesyuri` can bypass branch protection.
+4. Main branches are protected. For the moment, pull requests require approval @ximenesyuri.
 
 Please read our [Contributing Guide](https://github.com/lemmagrp/.github/blob/main/CONTRIBUTING.md), [Code of Conduct](https://github.com/lemmagrp/.github/blob/main/CODE_OF_CONDUCT.md), and [Security Policy](https://github.com/lemmagrp/.github/blob/main/SECURITY.md) before contributing.
 
