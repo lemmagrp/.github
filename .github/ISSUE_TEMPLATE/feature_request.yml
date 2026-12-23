@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest an improvement or new feature for a lemma group project.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository / component
+      placeholder: e.g. cli, website, infra
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the desired behavior or implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any other approaches or workarounds you considered.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
